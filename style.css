@@ -1,0 +1,73 @@
+/*Base style*/
+body{
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    background-color: #f5f5f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0%;
+    color: #333;
+
+}
+/*Profile card _Demostrationg Box Model*/
+.profile-card{
+  background-color:cornsilk:
+  width: 300px;
+  padding: 30px;
+  margin: 20px;
+  border-radius: 10px;
+  border: 1px solid #e1e1e1;
+  box-shadow: 0 4px 8px rgb(0,0,0);
+  text-align: center;
+  
+
+}
+/*Image styling*/
+.profile-img{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: fill;
+    border: 3px solid #4f4f4f;
+    margin-right: 90px;
+}
+/*text styling*/
+h1{
+    color: chocolate;
+    margin: 10px 0 5px 0;
+    /*top right bottom left */
+}
+title{
+    color: #7f8c8d;
+    font-style: italic;
+    margin-bottom: 20px;
+}
+/*Contact Info Section*/
+.bio{
+  line-height: 1.6;
+  padding: 0 15px;
+  /*horizontal padding*/
+  margin-bottom: 20px;
+}
+.contact-info{
+    background-color: #f9f9f9;
+    padding: 15px;
+    border-radius: 5px;
+    margin-top: 20px;
+    border-left: 4px;
+    border-left: 4px solid #4cad4c;
+}
+.contact-info{
+    margin: 8px 0;
+
+
+}
+.company-logo{
+    width: 100px;
+    height: 100px;
+    left:10px;
+    top: 10%;
+    
+}
+
